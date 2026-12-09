@@ -11,7 +11,7 @@ workflows:
         bundle_identifier: com.otwgrocers.customer
       vars:
         BUNDLE_ID: "com.otwgrocers.customer"
-        APP_STORE_APPLE_ID: YOUR_APP_STORE_APPLE_ID
+        APP_STORE_APPLE_ID: 6835791052
       flutter: stable
       xcode: latest
       cocoapods: default
