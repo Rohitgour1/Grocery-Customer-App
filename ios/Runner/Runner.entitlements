@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>aps-environment</key>
+	<string>development</string>
+	<key>com.apple.developer.applesignin</key>
+	<array>
+		<string>Default</string>
+	</array>
+	<!-- Universal Links. One entry per buyer domain, and that domain must serve
+	     /.well-known/apple-app-site-association (no file extension, Content-Type
+	     application/json, no redirect) naming this app's Team ID + bundle id.
+	     Without the file iOS silently opens Safari instead of the app. -->
+	<key>com.apple.developer.associated-domains</key>
+	<array>
+		<string>applinks:egrocerweb.wrteam.me</string>
+		<string>applinks:e-grocer-nextjs-three.vercel.app</string>
+	</array>
+</dict>
+</plist>

@@ -1,0 +1,30 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "egrocer-new-4d54a",
+          "appId": "1:384455231414:android:e551d7f21d8ec98465a317",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "ios": {
+        "default": {
+          "projectId": "egrocer-new-4d54a",
+          "appId": "1:384455231414:ios:c988390711a8170365a317",
+          "uploadDebugSymbols": false,
+          "fileOutput": "ios/Runner/GoogleService-Info.plist"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "egrocer-new-4d54a",
+          "configurations": {
+            "android": "1:384455231414:android:e551d7f21d8ec98465a317",
+            "ios": "1:384455231414:ios:c988390711a8170365a317"
+          }
+        }
+      }
+    }
+  }
+}

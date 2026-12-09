@@ -1,0 +1,8 @@
+<svg preserveAspectRatio="none" width="100%" height="100%" overflow="visible" style="display: block;" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="sort">
+<path id="Vector" d="M2.25 5.25H15.75" stroke="#FF9900" stroke-width="1.125" stroke-linecap="round"/>
+<path id="Vector_2" d="M4.5 9H13.5" stroke="#FF9900" stroke-width="1.125" stroke-linecap="round"/>
+<path id="Vector_3" d="M7.5 12.75H10.5" stroke="#FF9900" stroke-width="1.125" stroke-linecap="round"/>
+<path id="Vector_4" opacity="0" d="M17.625 0.375V17.625H0.375V0.375H17.625Z" stroke="#FF9900" stroke-width="0.75"/>
+</g>
+</svg>
