@@ -211,7 +211,8 @@ class IntroSliderScreenState extends State<IntroSliderScreen> {
     return GestureDetector(
       onTap: () {
         Constant.session.setBoolData(SessionManager.introSlider, true, false);
-        Navigator.pushReplacementNamed(context, loginAccountScreen);
+        Constant.session.setBoolData(SessionManager.keySkipLogin, true, false);
+        Navigator.pushReplacementNamed(context, mainHomeScreen);
       },
       child: Container(
         height: 52,

@@ -191,22 +191,27 @@ class _SplashScreenState extends State<SplashScreen> {
               }
             }
           } else {
+            Constant.session.setBoolData(
+              SessionManager.keySkipLogin,
+              true,
+              false,
+            );
             if (Constant.isVersionSystemOn == "1" &&
                 (Version.parse(Constant.currentRequiredAppVersion) >
                     Version.parse(currentAppVersion))) {
               if (Constant.requiredForceUpdate == "1") {
-                Navigator.pushReplacementNamed(context, loginAccountScreen);
+                Navigator.pushReplacementNamed(context, mainHomeScreen);
                 Navigator.pushReplacementNamed(
                   context,
                   appUpdateScreen,
                   arguments: true,
                 );
               } else {
-                Navigator.pushReplacementNamed(context, loginAccountScreen);
+                Navigator.pushReplacementNamed(context, mainHomeScreen);
                 Navigator.pushNamed(context, appUpdateScreen, arguments: false);
               }
             } else {
-              Navigator.pushReplacementNamed(context, loginAccountScreen);
+              Navigator.pushReplacementNamed(context, mainHomeScreen);
             }
           }
         }
@@ -309,20 +314,25 @@ class _SplashScreenState extends State<SplashScreen> {
               }
             }
           } else {
+            Constant.session.setBoolData(
+              SessionManager.keySkipLogin,
+              true,
+              false,
+            );
             if (await versionInformationAvailable()) {
               if (Constant.requiredIosForceUpdate == "1") {
-                Navigator.pushReplacementNamed(context, loginAccountScreen);
+                Navigator.pushReplacementNamed(context, mainHomeScreen);
                 Navigator.pushReplacementNamed(
                   context,
                   appUpdateScreen,
                   arguments: true,
                 );
               } else {
-                Navigator.pushReplacementNamed(context, loginAccountScreen);
+                Navigator.pushReplacementNamed(context, mainHomeScreen);
                 Navigator.pushNamed(context, appUpdateScreen, arguments: false);
               }
             } else {
-              Navigator.pushReplacementNamed(context, loginAccountScreen);
+              Navigator.pushReplacementNamed(context, mainHomeScreen);
             }
           }
         }
