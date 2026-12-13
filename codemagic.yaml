@@ -41,12 +41,9 @@ workflows:
           find . -name "Podfile" -execdir pod install \;
       - name: Flutter build ipa
         script: |
-          LATEST_BUILD=$(app-store-connect get-latest-testflight-build-number "$APP_STORE_APPLE_ID" || echo 0)
-          if [ "$LATEST_BUILD" -lt 1 ]; then LATEST_BUILD=1; fi
-          BUILD_NUMBER=$((LATEST_BUILD + 1))
           flutter build ipa --release \
             --build-name=1.0.0 \
-            --build-number=$BUILD_NUMBER \
+            --build-number=$(($BUILD_NUMBER + 1)) \
             --export-options-plist=/Users/builder/export_options.plist
     artifacts:
       - build/ios/ipa/*.ipa
