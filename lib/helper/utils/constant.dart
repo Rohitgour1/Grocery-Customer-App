@@ -11,7 +11,7 @@ class Constant {
   static String packageName = "com.otwgrocers.customer";
   static String appStoreUrl = "";
   static String playStoreUrl = "https://play.google.com/store/apps/details?id=com.otwgrocers.customer";
-  static String appName = "OTW Grocers";
+  static String appName = "OTW Grocery";
   static int minimumRequiredMobileNumberLength = 7;
   static int messageDisplayDuration = 3500;
   static int defaultImagesLoadLimitAtOnce = 10;
